@@ -1,0 +1,22 @@
+version: '3.8'
+
+services:
+  # The Web App
+  app:
+    build: .
+    ports:
+      - "8080:80"
+    volumes:
+      - .:/var/www/html
+    depends_on:
+      - db
+
+  # The Database
+  db:
+    image: mysql:5.7
+    restart: always
+    environment:
+      MYSQL_ROOT_PASSWORD: root
+      MYSQL_DATABASE: medeasy_db
+    ports:
+      - "3306:3306"

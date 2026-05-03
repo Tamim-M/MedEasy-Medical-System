@@ -1,7 +1,7 @@
 <?php
-$host = "localhost";
+$host = "db";
 $user = "root";
-$pass = "";
+$pass = "root";
 $dbname = "medeasy_db";
 
 $conn = mysqli_connect($host, $user, $pass, $dbname);
