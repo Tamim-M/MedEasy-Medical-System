@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>MedEasy | Find My Request</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+
+<body style="background:#34495e; display:flex; justify-content:center; align-items:center; min-height:100vh;">
+    <div
+        style="background:white; padding:40px; border-radius:15px; width:450px; box-shadow:0 10px 25px rgba(0,0,0,0.3); text-align:center;">
+        <h2 style="color:#2c3e50;"><i class="fas fa-search-location" style="color:#41a85f;"></i> Track Your Status</h2>
+        <p style="color:#7f8c8d; margin-bottom:25px;">Enter the name used during your request.</p>
+
+        <form action="recipient_request_tracker.php" method="POST">
+            <div style="margin-bottom:20px;">
+                <input type="text" name="recipient_name" placeholder="Full Name (e.g., John Doe)" required
+                    style="width:100%; padding:12px; border:1px solid #ddd; border-radius:8px; box-sizing:border-box;">
+            </div>
+            <button type="submit"
+                style="width:100%; padding:15px; background:#41a85f; color:white; border:none; border-radius:8px; font-weight:bold; cursor:pointer;">Search
+                Requests</button>
+        </form>
+        <a href="home.html"
+            style="display:block; margin-top:20px; color:#7f8c8d; text-decoration:none; font-size:0.9rem;">Back to
+            Home</a>
+    </div>
+</body>
+
+</html>

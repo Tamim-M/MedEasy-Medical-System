@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>MedEasy | Donate Medicine</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+
+<body style="background:#34495e; display:flex; justify-content:center; align-items:center; min-height:100vh;">
+    <div
+        style="background:white; padding:40px; border-radius:15px; width:450px; box-shadow:0 10px 25px rgba(0,0,0,0.3);">
+        <h2 style="color:#2c3e50; margin-bottom:25px;"><i class="fas fa-hand-holding-heart" style="color:#41a85f;"></i>
+            Donate Medicine</h2>
+
+        <form action="insert_medicine.php" method="POST">
+            <div style="margin-bottom:15px;">
+                <label style="display:block; font-weight:bold; color:#7f8c8d;">Medicine Name</label>
+                <input type="text" name="med_name" required
+                    style="width:100%; padding:10px; border-radius:5px; border:1px solid #ddd;">
+            </div>
+
+            <div style="margin-bottom:15px;">
+                <label style="display:block; font-weight:bold; color:#7f8c8d;">Dosage / Strength (e.g., 500mg)</label>
+                <input type="text" name="dosage" required
+                    style="width:100%; padding:10px; border-radius:5px; border:1px solid #ddd;">
+            </div>
+
+            <div style="margin-bottom:15px;">
+                <label style="display:block; font-weight:bold; color:#7f8c8d;">Category</label>
+                <select name="category" required
+                    style="width:100%; padding:10px; border-radius:5px; border:1px solid #ddd;">
+                    <option value="Painkillers">Painkillers</option>
+                    <option value="Antibiotics">Antibiotics</option>
+                    <option value="Vitamins">Vitamins</option>
+                </select>
+            </div>
+
+            <div style="display:flex; gap:10px; margin-bottom:20px;">
+                <div style="flex:1;">
+                    <label style="display:block; font-weight:bold; color:#7f8c8d;">Quantity</label>
+                    <input type="number" name="quantity" min="1" required
+                        style="width:100%; padding:10px; border-radius:5px; border:1px solid #ddd;">
+                </div>
+                <div style="flex:1;">
+                    <label style="display:block; font-weight:bold; color:#7f8c8d;">Expiry Date</label>
+                    <input type="date" name="expiry" required
+                        style="width:100%; padding:10px; border-radius:5px; border:1px solid #ddd;">
+                </div>
+            </div>
+
+            <button type="submit"
+                style="width:100%; padding:15px; background:#41a85f; color:white; border:none; border-radius:5px; font-weight:bold; cursor:pointer;">Submit
+                Donation</button>
+        </form>
+    </div>
+</body>
+
+</html>

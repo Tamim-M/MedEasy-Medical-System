@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MedEasy - Available Inventory</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+
+<body>
+
+    <header class="header dashboard-header">
+        <div class="logo">MedEasy</div>
+        <nav class="nav">
+            <span class="welcome-text">Welcome, Clinica Esperanza</span>
+            <a href="#" class="logout-link">Log Out</a>
+        </nav>
+    </header>
+
+    <main class="inventory-container">
+
+        <h1 class="inventory-title">Available Inventory</h1>
+
+        <div class="search-bar-container">
+            <input type="text" placeholder="Search item name, e.g., 'Surgical Masks'" class="search-input">
+            <button class="search-btn">Search</button>
+            <button class="notification-btn"><i class="far fa-bell"></i></button>
+        </div>
+
+        <div class="inventory-content-wrapper">
+
+            <aside class="filter-sidebar">
+                <h3>Filter Options</h3>
+
+                <div class="filter-group">
+                    <h4>Category</h4>
+                    <label class="checkbox-label">PPE (120)<input type="checkbox" checked><span
+                            class="checkmark"></span></label>
+                    <label class="checkbox-label">Medication (45)<input type="checkbox" checked><span
+                            class="checkmark"></span></label>
+                    <label class="checkbox-label">Equipment (18)<input type="checkbox"><span
+                            class="checkmark"></span></label>
+                </div>
+
+                <div class="filter-group">
+                    <h4>Expiry Risk</h4>
+                    <label class="radio-label">High Risk (&lt; 3 months)<input type="radio" name="risk"><span
+                            class="radio-mark"></span></label>
+                    <label class="radio-label">Medium Risk (3-6 months)<input type="radio" name="risk"><span
+                            class="radio-mark"></span></label>
+                    <label class="radio-label">Low Risk (&gt; 6 months)<input type="radio" name="risk" checked><span
+                            class="radio-mark"></span></label>
+                </div>
+
+                <button class="apply-filters-btn">Apply Filters</button>
+            </aside>
+
+            <section class="inventory-list">
+                <p class="match-info">Showing 16 items matching current filters.</p>
+
+                <div class="item-grid">
+
+                    <div class="item-card risk-high">
+                        <span class="risk-tag tag-high">High Risk</span>
+                        <h4 class="item-name">Ibuprofen (200mg)</h4>
+                        <p class="item-details">Category: Medication | Donor: MedCorp Hospital</p>
+                        <div class="item-stats">
+                            <span class="qty-label">AVAILABLE QTY</span>
+                            <span class="qty-value">300 Boxes</span>
+                            <span class="expires-date">Expires: 2025-01-15</span>
+                            <button class="request-btn">Request Item</button>
+                        </div>
+                    </div>
+
+                    <div class="item-card risk-low">
+                        <span class="risk-tag tag-low">Low Risk</span>
+                        <h4 class="item-name">N95 Respirator Masks</h4>
+                        <p class="item-details">Category: PPE | Donor: Supply Chain Inc.</p>
+                        <div class="item-stats">
+                            <span class="qty-label">AVAILABLE QTY</span>
+                            <span class="qty-value">15,000 Units</span>
+                            <span class="expires-date">Expires: 2028-06-01</span>
+                            <button class="request-btn">Request Item</button>
+                        </div>
+                    </div>
+
+                    <div class="item-card risk-medium">
+                        <span class="risk-tag tag-medium">Medium Risk</span>
+                        <h4 class="item-name">Digital Thermometers</h4>
+                        <p class="item-details">Category: Equipment | Donor: MedEquip Solutions</p>
+                        <div class="item-stats">
+                            <span class="qty-label">AVAILABLE QTY</span>
+                            <span class="qty-value">120 Units</span>
+                            <span class="expires-date">Expires: 2025-04-20</span>
+                            <button class="request-btn">Request Item</button>
+                        </div>
+                    </div>
+
+                </div>
+            </section>
+        </div>
+
+    </main>
+    <script src="main.js"></script>
+
+</body>
+
+</html>

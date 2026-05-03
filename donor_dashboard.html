@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MedEasy - My Donations</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header class="header dashboard-header">
+        <div class="logo">MedEasy</div>
+        <nav class="nav">
+            <span class="welcome-text">Welcome, Donor Corp!</span>
+            <a href="login.html" class="logout-link">Log Out</a>
+        </nav>
+    </header>
+
+    <main class="dashboard-layout">
+        <aside class="dashboard-sidebar">
+            <div class="sidebar-nav">
+                <p class="sidebar-heading">DASHBOARD</p>
+                <a href="#" class="nav-item active">My Donations</a>
+                <a href="#" class="nav-item">Account Settings</a>
+            </div>
+            <div class="impact-box">
+                <p class="impact-heading">Your Impact</p>
+                <p class="impact-value">12,500</p>
+                <p class="impact-label">Items Donated & Distributed</p>
+            </div>
+        </aside>
+
+        <section class="dashboard-content">
+            <div class="content-header">
+                <h2 id="demoTitle">My Donations</h2>
+                <button class="submit-btn" onclick="window.location.href='submit-donation.html'">
+                    + Submit New Donation
+                </button>
+            </div>
+
+            <div class="card submissions-card">
+                <p class="card-title">Recent Submissions (Showing 3 of 12)</p>
+                <table class="submissions-table">
+                    <thead>
+                        <tr>
+                            <th>ITEM</th>
+                            <th>QUANTITY</th>
+                            <th>EXPIRY DATE</th>
+                            <th>STATUS</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>Surgical Masks (N95)</td>
+                            <td>2,000 units</td>
+                            <td>2026-08-01</td>
+                            <td><span class="status-tag pending">Pending</span></td>
+                        </tr>
+                        <tr>
+                            <td>Amoxicillin (500mg)</td>
+                            <td>50 boxes</td>
+                            <td>2024-12-30</td>
+                            <td><span class="status-tag approved">Approved</span></td>
+                        </tr>
+                        <tr>
+                            <td>Digital Thermometers</td>
+                            <td>150 units</td>
+                            <td>N/A</td>
+                            <td><span class="status-tag distributed">Distributed</span></td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <div class="card" style="margin-top: 30px; border: 1px solid #e0e0e0; background-color: #fafafa;">
+                <p class="card-title">Account Verification (Task Q3 & Q4)</p>
+                <div style="display: flex; gap: 10px; margin-bottom: 20px;">
+                    <input type="text" id="Age" placeholder="Age"
+                        style="width: 70px; padding: 10px; border: 1px solid #dcdcdc; border-radius: 5px;">
+                    <input type="text" id="FName" placeholder="First Name"
+                        style="flex: 1; padding: 10px; border: 1px solid #dcdcdc; border-radius: 5px;">
+                    <input type="text" id="LName" placeholder="Last Name"
+                        style="flex: 1; padding: 10px; border: 1px solid #dcdcdc; border-radius: 5px;">
+                </div>
+                <button id="processBtn" class="submit-btn" style="width: auto; padding: 10px 25px;">Update
+                    Profile</button>
+                <div id="resultArea" style="margin-top: 20px; font-weight: 600; color: #2c3e50; min-height: 40px;">
+                </div>
+
+                <div style="margin-top: 30px; text-align: center; border-top: 1px solid #eee; padding-top: 20px;">
+                    <img id="statusIcon" src="images/verified-off.png" alt="Verify Status"
+                        style="width: 55px; cursor: pointer; display: block; margin: 0 auto 5px;">
+                    <p style="font-size: 0.85rem; color: #5e7087;">Click badge to toggle verification</p>
+                </div>
+            </div>
+        </section>
+    </main>
+    <script src="main.js"></script>
+</body>
+
+</html>

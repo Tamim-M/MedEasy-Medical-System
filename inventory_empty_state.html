@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MedEasy - Available Inventory (No Results)</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+
+<body>
+
+    <header class="header dashboard-header">
+        <div class="logo">MedEasy</div>
+        <nav class="nav">
+            <span class="welcome-text">Welcome, Clinica Esperanza</span>
+            <a href="#" class="logout-link">Log Out</a>
+        </nav>
+    </header>
+
+    <main class="inventory-container">
+
+        <h1 class="inventory-title">Available Inventory</h1>
+
+        <div class="search-bar-container">
+            <input type="text" value="[Search Term Used]" class="search-input">
+            <button class="search-btn">Search</button>
+            <button class="notification-btn"><i class="far fa-bell"></i></button>
+        </div>
+
+        <div class="inventory-content-wrapper">
+
+            <aside class="filter-sidebar">
+                <h3>Filter Options</h3>
+
+                <div class="filter-group">
+                    <h4>Category</h4>
+                    <label class="checkbox-label">PPE (0)<input type="checkbox"><span class="checkmark"></span></label>
+                    <label class="checkbox-label">Medication (0)<input type="checkbox"><span
+                            class="checkmark"></span></label>
+                    <label class="checkbox-label">Equipment (0)<input type="checkbox"><span
+                            class="checkmark"></span></label>
+                </div>
+
+                <div class="filter-group">
+                    <h4>Expiry Risk</h4>
+                    <label class="radio-label">High Risk<input type="radio" name="risk" checked><span
+                            class="radio-mark"></span></label>
+                    <label class="radio-label">Medium Risk<input type="radio" name="risk"><span
+                            class="radio-mark"></span></label>
+                    <label class="radio-label">Low Risk<input type="radio" name="risk"><span
+                            class="radio-mark"></span></label>
+                </div>
+
+                <button class="apply-filters-btn active">Apply Filters</button>
+            </aside>
+
+            <section class="inventory-list">
+                <div class="no-results-card">
+                    <div class="no-results-icon">
+                        <i class="far fa-frown"></i>
+                    </div>
+                    <h2 class="no-results-heading">No Supplies Match Your Criteria</h2>
+                    <p class="no-results-message">
+                        We could not find any available items matching <br>
+                        your current filters or search term.
+                    </p>
+
+                    <button class="clear-filters-btn">Clear Filters and Browse All</button>
+                    <button class="set-alerts-btn">Set Up Low-Stock Alerts</button>
+                </div>
+            </section>
+        </div>
+
+    </main>
+    <script src="main.js"></script>
+
+</body>
+
+</html>
